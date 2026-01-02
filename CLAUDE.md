@@ -564,7 +564,7 @@ Test with example workflow:
 ```bash
 # Install dependencies
 npm install reactflow zustand
-npm install -D tailwindcss postcss autoprefixer
+npm install -D tailwindcss postcss autoprefixer // CAREFUL, only if its below Tailwind v4, otherwise it comes preconfigured!!!
 npx tailwindcss init -p
 
 # Run development server
